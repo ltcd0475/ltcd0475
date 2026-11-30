@@ -2,7 +2,7 @@
 
 **Can we give neural models better structural priors instead of expecting scale to discover everything?**
 
-> **just a human trying to understand structure in a universe full of noise.**
+> **just a man trying to understand structure in a universe full of noise.**
 
 I study **Mathematics & Computer Science** and spend most of my time trying to understand how intelligent systems **see, reason, remember, and fail**.
 
