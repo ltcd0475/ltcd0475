@@ -15,7 +15,6 @@ medical vision-language models
 topological & structural reasoning
 graph-based intelligence
 agentic retrieval systems
-reliable / less-hallucinatory AI
 3D, spatial & multimodal reasoning
 ```
 ---
