@@ -1,10 +1,10 @@
 # QUANG NGUYEN
 
-**Can we give neural models better structural priors instead of expecting scale to discover everything?**
+**Can we give models better structural instead of expecting scale to discover everything?**
 
 > **just a man trying to understand structure in a universe full of noise.**
 
-I study **Mathematics & Computer Science** and spend most of my time trying to understand how intelligent systems **see, reason, remember, and fail**.
+I study **Mathematics & Computer Science** and spend most of my time to understand how systems **see, reason, remember, and fail**.
 
 ---
 
