@@ -10,13 +10,17 @@ I study **Mathematics & Computer Science** and spend most of my time to understa
 
 ### `currently exploring`
 
-```text
-medical vision-language models
-topological & structural reasoning
-graph-based intelligence
-agentic retrieval systems
-3D, spatial & multimodal reasoning
-```
+
+**medical vision-language models**
+
+**topological & structural reasoning**
+
+**graph-based intelligence**
+
+**agentic systems**
+
+**3D, spatial & multimodal reasoning**
+
 ---
 
 ### `research log`
