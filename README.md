@@ -17,7 +17,7 @@ I study **Mathematics & Computer Science** and spend most of my time to understa
 
 - graph-based intelligence
 
--magentic systems
+- agentic systems
 
 - 3D, spatial & multimodal reasoning
 
