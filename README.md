@@ -41,4 +41,4 @@ I'm always interested in conversations around **AI research, multimodal reasonin
 
 [LinkedIn](https://www.linkedin.com/in/quangnguyen0475/) ·
 [Email](mailto:nmquang0475@gmail.com)
-
+[Portfolio](https://ltcd0475.github.io/)
