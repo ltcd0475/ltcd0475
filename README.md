@@ -40,5 +40,5 @@ I study **Mathematics & Computer Science** and spend most of my time to understa
 I'm always interested in conversations around **AI research, multimodal reasoning, topology, graphs, and strange ideas that might actually work**.
 
 [LinkedIn](https://www.linkedin.com/in/quangnguyen0475/) ·
-[Email](mailto:nmquang0475@gmail.com)
+[Email](mailto:nmquang0475@gmail.com) ·
 [Portfolio](https://ltcd0475.github.io/)
